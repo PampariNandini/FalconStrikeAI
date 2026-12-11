@@ -1,0 +1,5 @@
+neo4j
+streamlit
+pandas
+plotly
+strands-agents[ollama]

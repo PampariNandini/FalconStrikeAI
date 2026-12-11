@@ -1,0 +1,23 @@
+flowchart TD
+    A["Simulated IAM Data"] --> B["IAM Security Analysis"]
+    B --> C[("Neo4j Database")]
+    C --> D["Attack Path Identification"]
+    D --> E["Risk Scoring"]
+    E --> F["Remediation Recommendations"]
+    E --> G["MITRE ATT&CK Mapping"]
+
+    H["Synthetic Security Events"] --> I["Safe Attack Simulator"]
+    I --> J["Detection Engine"]
+    J --> K["Security Alerts"]
+    K --> L["Attack-to-Alert Correlation"]
+    L --> M["SOC Investigation"]
+    M --> N["Incident Triage"]
+    N --> O["Defensive Playbooks"]
+
+    C --> P["Streamlit SOC Dashboard"]
+    F --> P
+    G --> P
+    K --> P
+    L --> P
+    M --> P
+    O --> P
