@@ -107,8 +107,8 @@ The prototype follows this workflow:
 
 Replace the placeholders with your actual repository URL and folder name.
 
-    git clone YOUR_REPOSITORY_URL
-    cd YOUR_PROJECT_FOLDER
+    git clone https://github.com/PampariNandini/FalconStrikeAI.git
+    cd FalconStrikeAI
 
 ### Create a virtual environment
 
